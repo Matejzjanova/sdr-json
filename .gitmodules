@@ -1,0 +1,6 @@
+[submodule "extern/sdr-ifaces"]
+	path = extern/sdr-ifaces
+	url = git@github.com:Matejzjanova/sdr-and-transfer-ifacess.git
+[submodule "extern/sdr-parser/extern/json"]
+	path = extern/sdr-parser/extern/json
+	url = https://github.com/nlohmann/json.git
